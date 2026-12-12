@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "name": "raj",
+        "course": "ece",
+        "gpa": 3.0
+    },
+    {
+        "id": 2,
+        "name": "brew",
+        "course": "ecs",
+        "gpa": 4.0
+    },
+    {
+        "id": 3,
+        "name": "rim",
+        "course": "ce",
+        "gpa": 2.0
+    }
+]
